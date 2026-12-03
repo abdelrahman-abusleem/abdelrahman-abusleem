@@ -15,11 +15,11 @@ I am looking for backend developer opportunities internationally and am open to 
 
 ## Selected public projects
 
-### [AI Meeting Task Extractor](https://github.com/abdelrahman-abusleem/ai-meeting-task-extractor)
-NestJS / TypeScript prototype connecting Fireflies transcripts and Gemini task extraction to GitHub and Jira issues. Uses Prisma/PostgreSQL for users, meetings, and issue records. The project extends an existing authentication starter; attribution and setup notes are in its README.
+### [MeetWise Backend](https://github.com/abdelrahman-abusleem/meetwise-backend)
+NestJS / TypeScript backend that turns meetings into reviewed, traceable actions. NestJS 11, Prisma / PostgreSQL, Redis and BullMQ for queues, encrypted transcript storage, and a review flow that keeps every approved action tied to its source evidence.
 
 ### [Gatekeeper](https://github.com/abdelrahman-abusleem/Gatekeeper)
-C# / .NET 10 admission-control prototype with domain models and xUnit / FluentAssertions tests. Redis waiting-queue infrastructure is in progress.
+C# / .NET 10 admission-control library: a Redis-backed virtual waiting room with atomic Lua scripts, JWT admission passes, and optional ASP.NET Core endpoint authorization. Published on NuGet as Gatekeeper.Infrastructure and Gatekeeper.AspNetCore, with a green CI build and xUnit tests running against real Redis.
 
 ## Connect
 
